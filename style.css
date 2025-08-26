@@ -1,0 +1,52 @@
+* {
+    color: white;
+    margin: 0;
+}
+
+html {
+    
+    background-color: rgb(91, 91, 91);
+}
+
+nav {
+    background-color: rgb(50, 50, 50);
+    display: block;
+    position: fixed;
+    width: 100%;
+    padding: 15px;
+}
+
+nav:hover {
+    cursor: pointer;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    background-color: transparent;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    font-size: 20px;
+    padding: 0;
+    margin: 0;
+    
+}
+
+nav ul li {
+    transition: 100ms;
+    border-radius: 10px;
+}
+
+nav ul li:hover {
+    scale: 1.1;
+    background-color: white;
+    color: black;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    background-color: transparent;
+}
